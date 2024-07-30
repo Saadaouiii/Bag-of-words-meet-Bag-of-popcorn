@@ -1,3 +1,1 @@
-"# titanic" 
-"# titanic" 
-"# Bag-of-words-meet-Bag-of-popcorn" 
+This model digs into sentiment analysis , it uses the  Word2Vec method . This method attempts to understand meaning and semantic relationships among wordsattempts to understand meaning and semantic relationships among words
